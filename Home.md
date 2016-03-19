@@ -1,6 +1,6 @@
 ## The Middle Torch
 
-This mod for Minecraft 1.7.10/1.8.9 adds a key to the game to place a torch. Configure that key to anything (e.g. middle mouse button) in the normal game setting.
+This mod for Minecraft 1.7.10/1.8.9/1.9 adds a key to the game to place a torch. Configure that key to anything (e.g. middle mouse button) in the normal game setting.
 
 ![](http://loenwind.info/middletorch_gui.png)
 
